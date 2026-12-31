@@ -1,0 +1,5 @@
+* text=auto eol=lf
+# Preserve exact source payload bytes across Windows and Linux checkouts.
+src/** -text
+*.png binary
+*.webp binary

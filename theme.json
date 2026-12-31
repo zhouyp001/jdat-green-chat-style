@@ -1,0 +1,15 @@
+{
+  "metadataVersion": 1,
+  "id": "zhouyp001.green-chat",
+  "name": "绿聊风格",
+  "author": "zhouyp001",
+  "description": "清爽灰色界面、原创绿芽头像与绿色日报气泡，按真实日期、时间及同步状态展示自己的工作记录。",
+  "version": 1,
+  "displayVersion": "1.0.0",
+  "minAppVersionCode": 8,
+  "requiredCapabilities": [
+    "diary.dynamic.v1",
+    "layout.visual.v2",
+    "assets.local.v1"
+  ]
+}

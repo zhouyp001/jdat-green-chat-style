@@ -1,0 +1,23 @@
+dist/
+*.jdtheme
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+manifest.json
+manifest.sig
+
+# Local build, editor and device diagnostics
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
