@@ -12,11 +12,13 @@
 
 ## 界面预览
 
-以下为原创绿聊视觉方案的真实 HTML 浏览器渲染，全部使用合成演示记录，不是 Android 实机截图。
+以下为 GitHub 托管 API35 模拟器（JustDid Android v1.3.1）的真实 320dp 应用视口，来自[独立 Android 验收](https://github.com/zhouyp001/jdat-green-chat-style/actions/runs/52883893524)的合成测试数据。已通过实际包验证及浅色/深色三项仪器测试；仅裁切测试宿主外部空区和系统栏，没有修改应用区像素。
 
 | 浅色 | 深色 |
 | --- | --- |
-| <img src="preview/prototype-light.png" width="240" alt="浅色绿聊风格 HTML 原型"> | <img src="preview/prototype-dark.png" width="240" alt="深色绿聊风格 HTML 原型"> |
+| <img src="preview/android-light.png" width="240" alt="浅色绿聊风格 Android 实际渲染"> | <img src="preview/android-dark.png" width="240" alt="深色绿聊风格 Android 实际渲染"> |
+
+原创 [HTML 浅色原型](preview/prototype-light.png) / [HTML 深色原型](preview/prototype-dark.png) 仍保留，使用不同的长篇合成示例。具体显示受真实 Android 宿主、字体和系统设置影响。
 
 ## 安装
 
